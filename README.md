@@ -51,6 +51,14 @@ Me chamo Lucas Araujo de Lima, tenho 18 anos e sou natural do Rio Grande do Sul.
 />
 <img 
     align="left" 
+    alt="FastAPI" 
+    title="FastAPI"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" 
+/>
+<img 
+    align="left" 
     alt="Airflow" 
     title="Airflow"
     width="30px" 
@@ -67,16 +75,16 @@ Me chamo Lucas Araujo de Lima, tenho 18 anos e sou natural do Rio Grande do Sul.
 />
 <img 
     align="left" 
-    alt="PostgreSql" 
-    title="PostgreSql"
+    alt="FireBird" 
+    title="FireBird"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebird/firebird-original.svg" 
 />
 <img 
     align="left" 
-    alt="PostgreSql" 
-    title="PostgreSql"
+    alt="Supabase" 
+    title="Supabase"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" 
