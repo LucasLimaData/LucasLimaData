@@ -35,11 +35,11 @@ Me chamo Lucas Araujo de Lima, tenho 18 anos e sou natural do Rio Grande do Sul.
 />
 <img 
     align="left" 
-    alt="N8n" 
-    title="N8n"
+    alt="Mint" 
+    title="Mint"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://static.cdnlogo.com/logos/n/75/n8n.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linuxmint/linuxmint-original.svg" 
 />
 <img 
     align="left" 
