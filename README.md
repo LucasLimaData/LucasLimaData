@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Lucas Araujo de Lima, tenho 18 anos e sou natural do Rio Grande do Sul. Concluí o ensino médio na E.E.M Gomes Jardim, e o curso técnico em informática na E.E.P Dr. Solon Tavares.
+Me chamo Lucas Araujo de Lima, tenho 18 anos e sou natural do Rio Grande do Sul. Concluí o ensino médio na E.E.M Gomes Jardim, e o curso técnico em informática na E.E.P Dr. Solon Tavares em 2025 e atualmente em 2026 faço Eng. Software na Faculdade Digital Descomplica e trabalho como assistente de Dados JR.
 
 
 ---
